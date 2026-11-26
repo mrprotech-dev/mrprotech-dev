@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Fayaz 👋
 
-<!--
-**mrprotech-dev/mrprotech-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First year BEng Aerospace Engineering student at City St George's, University of London.
 
-Here are some ideas to get you started:
+### What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• **[PodPal](https://github.com/mrprotech-dev/PodPal):** AirPods battery popup, auto pause and stereo sound with a mic, for Windows 10 and 11. Written in C# and .NET.
+
+• **Websites** for local businesses, as MRProtech.
+
+• **Home lab:** a Proxmox server running my own self hosted services.
+
+• **Hardware:** Arduino, PCB design and CAD in Fusion 360.
+
+### Currently
+
+Learning Python for engineering, and working on the payload team for the European Rocketry Challenge (EuRoC).
+
+### Tools
+
+C#, .NET, Python, HTML, CSS, JavaScript, TypeScript, React, Astro, Tailwind, Fusion 360, Proxmox
